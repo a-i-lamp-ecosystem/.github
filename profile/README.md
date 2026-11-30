@@ -1,6 +1,6 @@
 # A.I. Lamp Ecosystem
 
-![A.I. Lamp Ecosystem](./hero-banner.png)
+![A.I. Lamp Ecosystem](../assets//hero-banner.png)
 
 > More than a lamp. A character brought to life.
 
